@@ -1,93 +1,305 @@
-
 <!DOCTYPE html>
 <html lang="es-AR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reservas Naturales de Argentina</title>
+    <title>Patagonia Salvaje | Reservas Naturales de Argentina</title>
+    <meta name="description" content="Viajes exclusivos a las reservas naturales más impresionantes de Argentina.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>🌿 Reservas Naturales de Argentina 🦙</h1>
-        <p class="subtitulo">¡Descubrí los paisajes más increíbles del país!</p>
-    </header>
-
-    <nav>
-        <a href="#inicio">🏠 Inicio</a>
-        <a href="#reservas">🌳 Reservas</a>
-        <a href="#info">📖 Información</a>
-        <a href="#contacto">✉️ Contacto</a>
-    </nav>
-
-    <!-- Banner principal con imagen de fondo -->
-    <div class="banner" id="inicio">
-        <h2>🇦🇷 La naturaleza argentina te espera</h2>
-        <p>Desde las cataratas del norte hasta los glaciares del sur 🏔️</p>
-    </div>
-
-    <div class="contenido">
-        <h2 id="reservas">✨ Reservas que tenés que conocer</h2>
-
-        <div class="reserva">
-            <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800" alt="Cataratas del Iguazú">
-            <h3>🌊 Parque Nacional Iguazú</h3>
-            <p class="ubicacion">📍 Misiones</p>
-            <p>¡Las cataratas más impresionantes del mundo! Selva, animales y un espectáculo de agua que te deja sin palabras.</p>
-        </div>
-
-        <div class="reserva">
-            <img src="https://images.unsplash.com/photo-1531176175280-33e81dd79f1e?w=800" alt="Glaciar Perito Moreno">
-            <h3>🧊 Parque Nacional Los Glaciares</h3>
-            <p class="ubicacion">📍 Santa Cruz</p>
-            <p>Acá está el famoso Glaciar Perito Moreno. ¡Hielo gigante que se mueve y hace un ruido impresionante!</p>
-        </div>
-
-        <div class="reserva">
-            <img src="https://images.unsplash.com/photo-1621114613040-3c0462363b23?w=800" alt="Nahuel Huapi">
-            <h3>🏞️ Parque Nacional Nahuel Huapi</h3>
-            <p class="ubicacion">📍 Río Negro / Neuquén</p>
-            <p>El primer parque nacional de Argentina. Lagos azules, bosques y montañas para perderse.</p>
-        </div>
-
-        <div class="reserva">
-            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Talampaya">
-            <h3>🏜️ Parque Nacional Talampaya</h3>
-            <p class="ubicacion">📍 La Rioja</p>
-            <p>Rocas rojizas gigantes, cañones y dibujos antiguos. ¡Parece otro planeta!</p>
-        </div>
-
-        <div class="reserva">
-            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800" alt="Península Valdés">
-            <h3>🐋 Península Valdés</h3>
-            <p class="ubicacion">📍 Chubut</p>
-            <p>Acá podés ver ballenas, elefantes marinos y hasta orcas. ¡Un show de la naturaleza!</p>
-        </div>
-
-        <div class="reserva">
-            <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=800" alt="Esteros del Iberá">
-            <h3>🐊 Esteros del Iberá</h3>
-            <p class="ubicacion">📍 Corrientes</p>
-            <p>Un humedal gigante lleno de yacarés, carpinchos y aves. ¡Y están trayendo de vuelta al yaguareté!</p>
-        </div>
-
-        <div class="info" id="info">
-            <h3>🌎 ¿Por qué cuidarlas?</h3>
-            <p>Argentina tiene de todo: selvas, glaciares, montañas, humedales... Las reservas protegen todo esto para que las futuras generaciones también lo disfruten.</p>
-            <ul>
-                <li>🏞️ Más de <strong>40 parques nacionales</strong></li>
-                <li>📏 Más de <strong>5 millones de hectáreas</strong> protegidas</li>
-                <li>🦜 Más de <strong>1000 especies de aves</strong></li>
+    <!-- nav -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">
+                <span class="logo-mark">◆</span>
+                <span class="logo-text">Patagonia <em>Salvaje</em></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#experiencias">Experiencias</a></li>
+                <li><a href="#contacto" class="btn-nav">Reservar</a></li>
             </ul>
         </div>
-    </div>
+    </nav>
 
-    <footer id="contacto">
-        <p>🌿 <strong>Reservas Naturales Argentinas</strong> 🌿</p>
-        <p>✉️ Contacto: info@reservasargentinas.com</p>
-        <p>© 2026 - ¡Cuidemos la naturaleza juntos! 💚</p>
+    <!-- hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">
+                <span class="line"></span>
+                <span>Argentina · Naturaleza · Vida</span>
+            </p>
+            <h1 class="hero-title">
+                La tierra <br>
+                <span class="italic">que respira</span> <br>
+                salvaje.
+            </h1>
+            <p class="hero-subtitle">
+                Un viaje por las reservas naturales más extraordinarias del país.
+                Paisajes que no se olvidan.
+            </p>
+            <div class="hero-meta">
+                <span>Desde 1980</span>
+                <span class="dot">·</span>
+                <span>40+ Parques</span>
+                <span class="dot">·</span>
+                <span>Turismo responsable</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- intro -->
+    <section class="intro" id="historia">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-left">
+                    <span class="section-tag">Nuestra esencia</span>
+                    <h2 class="intro-title">
+                        No vendemos viajes. <br>
+                        <span class="handwritten">Contamos historias.</span>
+                    </h2>
+                </div>
+                <div class="intro-right">
+                    <p class="intro-text">
+                        Cada reserva que visitás es un capítulo de la historia natural de Argentina.
+                        Desde los saltos rugientes de Iguazú hasta el silencio helado del Perito Moreno,
+                        cada paisaje tiene algo que decirte.
+                    </p>
+                    <p class="intro-text">
+                        Nosotros solo te llevamos a escuchar. Con respeto, con tiempo,
+                        con los sentidos abiertos.
+                    </p>
+                    <div class="intro-signature">
+                        <span class="handwritten">— El equipo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- reservas -->
+    <section class="reservas" id="reservas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Destinos</span>
+                <h2 class="section-title">Seis reservas. <span class="italic">Seis mundos.</span></h2>
+            </div>
+
+            <div class="reservas-list">
+
+                <!-- iguazu -->
+                <article class="reserva-row">
+                    <div class="reserva-number">01</div>
+                    <div class="reserva-image">
+                        <img src="https://media.istockphoto.com/id/1369791310/es/foto/vista-de-las-cataratas-del-iguaz%C3%BA-frontera-entre-brasil-y-argentina.jpg?s=612x612&w=0&k=20&c=-ODiTkULc7AduTWuC7StjUYizplhpAYaVhw0JcheAbg=" alt="Cataratas del Iguazú">
+                    </div>
+                    <div class="reserva-info">
+                        <span class="reserva-location">Misiones · Selva subtropical</span>
+                        <h3>Parque Nacional Iguazú</h3>
+                        <p>275 saltos de agua cayendo entre la selva. Un rugido que se siente en el pecho. Patrimonio de la Humanidad y una de las Siete Maravillas Naturales del mundo.</p>
+                        <a href="https://www.instagram.com/parque.nacional.iguazu/" target="_blank" rel="noopener" class="reserva-link">Ver en Instagram →</a>
+                    </div>
+                </article>
+
+                <!-- glaciares -->
+                <article class="reserva-row reverse">
+                    <div class="reserva-number">02</div>
+                    <div class="reserva-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwymLIe6IjMiTpLec5dViJCHdq6AX6L4binDF_2262Pg&s=10" alt="Glaciar Perito Moreno">
+                    </div>
+                    <div class="reserva-info">
+                        <span class="reserva-location">Santa Cruz · Patagonia austral</span>
+                        <h3>Los Glaciares</h3>
+                        <p>El Perito Moreno avanza hasta 2 metros por día. Rompe, cruje, cae al agua. Uno de los pocos glaciares del planeta que todavía crece.</p>
+                        <a href="https://www.instagram.com/pn_losglaciares/" target="_blank" rel="noopener" class="reserva-link">Ver en Instagram →</a>
+                    </div>
+                </article>
+
+                <!-- nahuel huapi -->
+                <article class="reserva-row">
+                    <div class="reserva-number">03</div>
+                    <div class="reserva-image">
+                        <img src="https://www.shutterstock.com/image-photo/nahuel-huapi-national-park-panoramic-260nw-599709101.jpg" alt="Lago Nahuel Huapi">
+                    </div>
+                    <div class="reserva-info">
+                        <span class="reserva-location">Río Negro / Neuquén · Lagos andinos</span>
+                        <h3>Nahuel Huapi</h3>
+                        <p>El primer parque nacional de Argentina, creado en 1934. Bosques de lengas y coihues, lagos azul profundo y el Cerro Tronador vigilando desde arriba.</p>
+                        <a href="https://www.instagram.com/parquenacionalnahuelhuapi/" target="_blank" rel="noopener" class="reserva-link">Ver en Instagram →</a>
+                    </div>
+                </article>
+
+                <!-- talampaya -->
+                <article class="reserva-row reverse">
+                    <div class="reserva-number">04</div>
+                    <div class="reserva-image">
+                        <img src="https://turismo.larioja.gob.ar/wp-content/uploads/2025/03/314134308_10159296005320888_2449385292205761617_n.jpg" alt="Cañones de Talampaya">
+                    </div>
+                    <div class="reserva-info">
+                        <span class="reserva-location">La Rioja · Desierto rojo</span>
+                        <h3>Talampaya</h3>
+                        <p>Cañones de piedra rojiza tallados por el viento durante millones de años. Petroglifos ancestrales y un silencio que pesa. Parece Marte, pero es Cuyo.</p>
+                        <a href="https://www.instagram.com/parquenacionaltalampaya/" target="_blank" rel="noopener" class="reserva-link">Ver en Instagram →</a>
+                    </div>
+                </article>
+
+                <!-- valdes -->
+                <article class="reserva-row">
+                    <div class="reserva-number">05</div>
+                    <div class="reserva-image">
+                        <img src="https://media.istockphoto.com/id/639727812/es/foto/avistamiento-de-ballenas-en-pen%C3%ADnsula-vald%C3%A9s-argentina.jpg?s=612x612&w=0&k=20&c=ie_zyN2fN6MFluhoDnUrgy5s0xTjrscFBXYcLhkarIc=" alt="Fauna marina en Península Valdés">
+                    </div>
+                    <div class="reserva-info">
+                        <span class="reserva-location">Chubut · Costa patagónica</span>
+                        <h3>Península Valdés</h3>
+                        <p>Ballenas francas australes, elefantes marinos, orcas que cazan en la orilla y colonias de pingüinos. El santuario de vida marina más importante del sur.</p>
+                        <a href="https://www.instagram.com/peninsulavaldesoficial/" target="_blank" rel="noopener" class="reserva-link">Ver en Instagram →</a>
+                    </div>
+                </article>
+
+                <!-- ibera -->
+                <article class="reserva-row reverse">
+                    <div class="reserva-number">06</div>
+                    <div class="reserva-image">
+                        <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=900" alt="Esteros del Iberá">
+                    </div>
+                    <div class="reserva-info">
+                        <span class="reserva-location">Corrientes · Humedales</span>
+                        <h3>Esteros del Iberá</h3>
+                        <p>Uno de los humedales más grandes del planeta. Yacarés, carpinchos, ciervos de los pantanos y el regreso histórico del yaguareté.</p>
+                        <a href="https://www.instagram.com/parquenacionalibera/" target="_blank" rel="noopener" class="reserva-link">Ver en Instagram →</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="stat-number">40+</span>
+                    <span class="stat-label">Parques nacionales</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5M</span>
+                    <span class="stat-label">Hectáreas protegidas</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">1000</span>
+                    <span class="stat-label">Especies de aves</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number italic">∞</span>
+                    <span class="stat-label">Razones para visitar</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- experiencias -->
+    <section class="experiencias" id="experiencias">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Vivílo</span>
+                <h2 class="section-title">Experiencias <span class="italic">que quedan.</span></h2>
+            </div>
+
+            <div class="experiencias-grid">
+                <div class="experiencia">
+                    <span class="exp-num">01</span>
+                    <h3>Trekking secreto</h3>
+                    <p>Senderos que no figuran en los mapas, con guías que conocen cada piedra.</p>
+                </div>
+                <div class="experiencia">
+                    <span class="exp-num">02</span>
+                    <h3>Fauna en vivo</h3>
+                    <p>Avistaje con binoculares profesionales. Ballenas, cóndores, yaguaretés.</p>
+                </div>
+                <div class="experiencia">
+                    <span class="exp-num">03</span>
+                    <h3>Cielos del sur</h3>
+                    <p>Astroturismo en los cielos más limpios del hemisferio sur.</p>
+                </div>
+                <div class="experiencia">
+                    <span class="exp-num">04</span>
+                    <h3>Sabores de la tierra</h3>
+                    <p>Gastronomía regional maridada con vinos de altura.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- cta -->
+    <section class="cta" id="contacto">
+        <div class="cta-bg"></div>
+        <div class="cta-content">
+            <span class="section-tag light">Tu próximo viaje</span>
+            <h2>¿Listo para <span class="italic">escuchar</span> a la tierra?</h2>
+            <p>Cupos limitados. Experiencias irrepetibles.</p>
+            <a href="mailto:reservas@patagoniasalvaje.com" class="btn-primary">Reservar ahora</a>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#inicio" class="logo footer-logo">
+                        <span class="logo-mark">◆</span>
+                        <span class="logo-text">Patagonia <em>Salvaje</em></span>
+                    </a>
+                    <p>Experiencias únicas en las reservas naturales de Argentina.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explorar</h4>
+                    <ul>
+                        <li><a href="#reservas">Reservas</a></li>
+                        <li><a href="#experiencias">Experiencias</a></li>
+                        <li><a href="#historia">Nosotros</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>Buenos Aires, Argentina</li>
+                        <li>reservas@patagoniasalvaje.com</li>
+                        <li>+54 11 5555-5555</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Seguinos</h4>
+                    <div class="social">
+                        <a href="https://www.instagram.com/parquesnacionalesar/" target="_blank" rel="noopener">Parques Nacionales 🇦🇷</a>
+                        <a href="https://www.instagram.com/parque.nacional.iguazu/" target="_blank" rel="noopener">Iguazú</a>
+                        <a href="https://www.instagram.com/pn_losglaciares/" target="_blank" rel="noopener">Los Glaciares</a>
+                        <a href="https://www.instagram.com/peninsulavaldesoficial/" target="_blank" rel="noopener">Península Valdés</a>
+                        <a href="https://www.instagram.com/parquenacionalibera/" target="_blank" rel="noopener">Iberá</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Patagonia Salvaje · Hecho con amor por la naturaleza argentina</p>
+            </div>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
